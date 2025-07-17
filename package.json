@@ -9,9 +9,16 @@
 		"lint": "next lint",
 		"deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
 		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-		"cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts"
+		"cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
+		"dev:mastra": "mastra dev --dir src/mastra",
+		"build:mastra": "mastra build --dir src/mastra"
 	},
 	"dependencies": {
+		"@ai-sdk/anthropic": "^1.2.12",
+		"@mastra/cloudflare-d1": "^0.12.1",
+		"@mastra/core": "^0.10.15",
+		"@mastra/loggers": "^0.10.3",
+		"@mastra/memory": "^0.11.3",
 		"@opennextjs/cloudflare": "^1.5.1",
 		"next": "15.3.5",
 		"react": "^19.0.0",
@@ -25,8 +32,10 @@
 		"@types/react-dom": "^19",
 		"eslint": "^9",
 		"eslint-config-next": "15.3.5",
+		"mastra": "^0.10.13",
 		"tailwindcss": "^4",
 		"typescript": "^5",
 		"wrangler": "^4.25.0"
-	}
+	},
+	"packageManager": "pnpm@9.15.2+sha512.93e57b0126f0df74ce6bff29680394c0ba54ec47246b9cf321f0121d8d9bb03f750a705f24edc3c1180853afd7c2c3b94196d0a3d53d3e069d9e2793ef11f321"
 }
