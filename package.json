@@ -20,7 +20,7 @@
 		"@mastra/loggers": "^0.10.6",
 		"@mastra/memory": "^0.12.1",
 		"@opennextjs/cloudflare": "^1.6.5",
-		"next": "15.4.5",
+		"next": "15.4.7",
 		"react": "^19.1.1",
 		"react-dom": "^19.1.1"
 	},
